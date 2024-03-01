@@ -1,5 +1,6 @@
 1. Feature list:
 User Authentication
+
 Users should be able to register for an account.
 Users should be able to log in and log out.
 
