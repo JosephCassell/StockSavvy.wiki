@@ -2,7 +2,7 @@
 
 ![Screenshot 2024-05-04 120749](https://github.com/JosephCassell/StockSavvy/assets/131495429/13b875d5-2174-4784-ba9d-4122112a10b1)
 
-Stock Savvy is a clone application of stock trading site Robinhood, aimed at providing users with a platform to manage their stock portfolios and watchlists. It features a backend built with Flask and SQLAlchemy, utilizing Alembic for database migrations. The frontend is developed using React with Vite, and state management is handled by Redux Thunks.
+Stock Savvy is a clone application of stock trading site Robinhood, aimed at providing users with a platform to manage their stock portfolios and watchlists. It features a backend built with Flask and SQLAlchemy, utilizing Alembic for database migrations. The frontend is developed using React with Vite, and state management is handled by Redux Thunks. You can find a live version of the application [here](https://stocksavvy-d9kn.onrender.com).
 
 ## Features
 
